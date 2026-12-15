@@ -156,6 +156,11 @@ const replies = {
   no: "Thank you for letting us know. We'll miss you."
 };
 const form = $('form');
+// "required" alone lets a name made only of spaces through.
+form.elements.name.addEventListener('input', e => {
+  const v = e.target.value;
+  e.target.setCustomValidity(v && !v.trim() ? 'Please enter your name.' : '');
+});
 form.addEventListener('submit', async e => {
   e.preventDefault();
   const data = new FormData(form);
