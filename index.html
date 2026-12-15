@@ -54,7 +54,8 @@ button.btn{width:100%}
 #rooms{background:var(--pale);margin-top:24px;padding-top:40px}
 #rooms+section{padding-top:40px}
 .signoff{font-size:27px}
-strong{font-weight:700;color:#052a47;-webkit-text-stroke:.35px currentColor}
+strong{font-weight:700;font-size:1.08em;color:var(--blue);-webkit-text-stroke:.7px currentColor}
+strong a{color:inherit}
 strong.break{display:block;margin-top:12px}
 .hp{position:absolute;left:-9999px}
 #error{color:#7c1730;font-weight:600;margin:12px auto 0;text-align:center}
@@ -112,10 +113,10 @@ a.btn:not([href]){cursor:default}
     <form id="form">
       <fieldset>
         <legend>Do you think you'll be able to attend?</legend>
-        <label class="choice"><input type="radio" name="response" value="yes" required> Yes, I'm coming</label>
-        <label class="choice"><input type="radio" name="response" value="likely"> I think so</label>
-        <label class="choice"><input type="radio" name="response" value="unsure"> Not sure yet</label>
-        <label class="choice"><input type="radio" name="response" value="no"> I don't think I can make it</label>
+        <label class="choice"><input type="radio" name="response" value="yes" required> Yes, I'm coming.</label>
+        <label class="choice"><input type="radio" name="response" value="likely"> I think so.</label>
+        <label class="choice"><input type="radio" name="response" value="unsure"> Not sure yet.</label>
+        <label class="choice"><input type="radio" name="response" value="no"> I don't think I can make it.</label>
       </fieldset>
       <label class="field"><span>Your name, plus any other adults you're replying for:</span><input type="text" name="name" autocomplete="name" maxlength="200" required></label>
       <label class="field"><span>Anything we should know? (optional)</span><textarea name="note" maxlength="1000"></textarea></label>
