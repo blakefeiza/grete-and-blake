@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Grete &amp; Blake, January 11, 2028</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f4a78;--pale:#eaf2f8;--paper:#fff;--blue:#0b639e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 21px/1.45 "Cormorant Garamond",Georgia,serif;text-align:center}
+.title{padding:14px 12px 16px;border-bottom:3px solid var(--blue)}
+.slides{--h:clamp(300px,52vh,460px);position:relative;height:var(--h);width:calc(var(--h)*2/3);max-width:calc(100% - 32px);margin:14px auto 0;background:var(--pale)}
+@supports (height:1svh){.slides{--h:clamp(300px,52svh,460px)}}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.slides img.was{opacity:1;z-index:1}
+.slides img.on{opacity:1;z-index:2;transition:opacity 1.2s ease}
+@media (prefers-reduced-motion:reduce){.slides img.on{transition:none}}
+h1,h2,.date,.place{font-family:Marcellus,Georgia,serif;font-weight:400}
+h1{font-size:clamp(36px,11vw,52px);line-height:1.1;margin:0}
+.save{font-family:Marcellus,Georgia,serif;font-size:clamp(15px,4.4vw,18px);margin:0 auto}
+.date{font-size:clamp(26px,7.6vw,34px);line-height:1.2;margin:0 auto}
+.place{font-size:clamp(14px,4.2vw,18px);margin:0 auto}
+h2{font-size:28px;line-height:1.2;margin:0 0 12px}
+p{margin:0 auto 14px;max-width:30em;text-wrap:pretty}
+p:last-child{margin-bottom:0}
+a{color:inherit}
+section{padding:44px 24px}
+.adults{max-width:24em;margin:26px auto;padding:18px 0;border-block:1px solid #0b639e55}
+.adults h2{font-size:26px;margin-bottom:4px}
+dl{margin:20px auto 0;max-width:29em;text-align:left}
+dl div{display:grid;grid-template-columns:6em 1fr;gap:14px;padding:13px 0;border-top:1px solid #0b639e33}
+dt{font-family:Marcellus,Georgia,serif;font-size:17px;padding-top:3px}
+dd{margin:0}
+.reply{background:var(--pale)}
+form{max-width:25em;margin:22px auto 0;text-align:left}
+fieldset{border:0;padding:0;margin:0 0 22px}
+legend,.field span{display:block;font-weight:600;margin-bottom:8px;padding:0}
+.choice{display:flex;align-items:center;gap:12px;padding:14px;background:var(--paper);border:1px solid var(--ink);margin-top:-1px;cursor:pointer}
+.choice input{margin:0;width:17px;height:17px;accent-color:var(--blue);flex:none}
+.choice:has(input:checked){background:var(--ink);color:#fff}
+.field{display:block;margin-bottom:18px}
+input[type=text],textarea{width:100%;font:inherit;color:inherit;background:var(--paper);border:1px solid var(--ink);border-radius:0;padding:10px 12px}
+textarea{resize:vertical;min-height:76px}
+.btn{display:inline-block;font:400 18px Marcellus,Georgia,serif;background:var(--ink);color:#fff;border:1px solid var(--ink);border-radius:0;padding:15px 30px;cursor:pointer;text-decoration:none}
+button.btn{width:100%}
+.btn:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.hp{position:absolute;left:-9999px}
+#error{color:#7c1730;font-weight:600;margin:12px auto 0;text-align:center}
+#thanks{text-align:center;margin-top:22px}
+a.btn:not([href]){cursor:default}
+[hidden]{display:none !important}
+@media (min-width:900px){section{padding:52px 40px}}
+@media (max-width:420px){dl div{grid-template-columns:1fr;gap:2px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <div class="title">
+    <p class="save">Early RSVP</p>
+    <h1>Grete &amp; Blake</h1>
+    <p class="date">January 11, 2028</p>
+    <p class="place">UNICO 20°87°, Riviera Maya, Mexico</p>
+  </div>
+  <div class="slides" role="group" aria-label="Photos of Grete and Blake">
+    <img class="on" src="photos/1.jpg" width="900" height="1350" alt="Grete and Blake together on the beach at sunset">
+    <img src="photos/2.jpg" width="900" height="1350" alt="Grete standing behind Blake with her hand on his arm">
+    <img src="photos/3.jpg" width="900" height="1350" alt="Blake carrying Grete, who is showing her ring">
+    <img src="photos/4.jpg" width="900" height="1350" alt="Grete standing on the beach, looking at Blake">
+    <img src="photos/5.jpg" width="900" height="1350" alt="Blake standing on the beach, with Grete looking back at him">
+    <img src="photos/6.jpg" width="900" height="1350" alt="Blake hugging Grete from behind at the water">
+  </div>
+</header>
+<main>
+  <section>
+    <p>We're getting married in Mexico and would love to celebrate with you. A formal invitation will follow.</p>
+    <div class="adults">
+      <h2>All-Inclusive, Adults Only</h2>
+      <p>UNICO 20°87° is an all-inclusive resort for guests 18 and older.</p>
+    </div>
+    <p><a href="#rsvp">Send an Early RSVP</a></p>
+  </section>
+
+  <section style="padding-top:0">
+    <h2>The Details</h2>
+    <dl>
+      <div><dt>When</dt><dd>Tuesday, January 11, 2028 at 5:00&nbsp;PM</dd></div>
+      <div><dt>Where</dt><dd>UNICO 20°87° Hotel Riviera Maya<br>An all-inclusive, adults-only resort<br><a href="https://www.google.com/maps/search/?api=1&query=UNICO+20%C2%B087%C2%B0+Hotel+Riviera+Maya" target="_blank" rel="noopener">Carretera Federal 307, Km 260, Playa del Carmen, Quintana Roo 77710, Mexico</a></dd></div>
+      <div><dt>Passport</dt><dd>You need a valid passport, so please check yours early.</dd></div>
+      <div><dt>Flights</dt><dd>Fly into Cancun airport (CUN). We'll ask for your flight details later.</dd></div>
+      <div><dt>Rooms</dt><dd>The minimum stay to attend the wedding is 3 nights. Guests must reserve their rooms through <a href="#rooms">our room block's unique booking link</a>.</dd></div>
+    </dl>
+  </section>
+
+  <section class="reply" id="rsvp">
+    <h2>Early RSVP</h2>
+    <p>Are you thinking of joining us? This isn't a final answer. It just helps us plan.</p>
+    <form id="form">
+      <fieldset>
+        <legend>Will You Be There?</legend>
+        <label class="choice"><input type="radio" name="response" value="yes" required> Yes, I'm coming</label>
+        <label class="choice"><input type="radio" name="response" value="likely"> I think so</label>
+        <label class="choice"><input type="radio" name="response" value="unsure"> Not sure yet</label>
+        <label class="choice"><input type="radio" name="response" value="no"> I don't think I can make it</label>
+      </fieldset>
+      <label class="field"><span>Your Name, Plus Any Other Adults You're Replying For</span><input type="text" name="name" autocomplete="name" maxlength="200" required></label>
+      <label class="field"><span>Anything We Should Know? (Optional)</span><textarea name="note" maxlength="1000"></textarea></label>
+      <label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+      <button class="btn" type="submit">Send Reply</button>
+      <p id="error" role="alert" hidden>That didn't send. Please try again in a moment.</p>
+    </form>
+    <div id="thanks" role="status" tabindex="-1" hidden>
+      <p id="thanksText"></p>
+      <p><a href="#rsvp" id="again">Change Your Answer</a></p>
+    </div>
+  </section>
+
+  <section id="rooms">
+    <h2>Booking Your Room</h2>
+    <p>The minimum stay to attend the wedding is 3 nights. Guests must reserve their rooms through our room block's unique booking link.</p>
+    <p>If you're certain you're coming, you can book now. There's no rush: the link will be available again with the main RSVP. We're sharing it early because rooms are first come, first served, so feel free to grab yours.</p>
+    <p><a class="btn" id="book" target="_blank" rel="noopener">Book a Room</a></p>
+  </section>
+
+  <section>
+    <p>Can't wait to see you!<br>Love,<br>Grete &amp; Blake</p>
+  </section>
+</main>
+</div>
+<script src="config.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const cfg = window.CONFIG;
+// Without a link the button is visible but does nothing.
+if (cfg.bookingUrl) $('book').href = cfg.bookingUrl;
+
+const replies = {
+  yes: "We're so happy you're coming. If you're certain, you can book your room below whenever you like.",
+  likely: "Thank you. We hope you can make it.",
+  unsure: "Thank you. There's plenty of time to decide.",
+  no: "Thank you for letting us know. We'll miss you."
+};
+const form = $('form');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const data = new FormData(form);
+  const button = form.querySelector('button');
+  const response = data.get('response');
+  $('error').hidden = true;
+  button.disabled = true; button.textContent = 'Sending';
+  try {
+    if (!data.get('website')) {
+      const res = await fetch(cfg.supabaseUrl + '/rest/v1/wedding_rsvps', {
+        method: 'POST',
+        headers: { apikey: cfg.supabaseKey,
+                   'Content-Type': 'application/json', Prefer: 'return=minimal' },
+        body: JSON.stringify({ name: data.get('name').trim(), response, note: data.get('note').trim() || null })
+      });
+      if (!res.ok) throw new Error(res.status);
+    }
+    $('thanksText').textContent = replies[response];
+    form.hidden = true; $('thanks').hidden = false; $('thanks').focus();
+  } catch (err) {
+    $('error').hidden = false;
+  }
+  button.disabled = false; button.textContent = 'Send Reply';
+});
+const shots = document.querySelectorAll('.slides img');
+let shown = 0;
+setInterval(() => {
+  const n = (shown + 1) % shots.length;
+  if (document.hidden || !shots[n].complete) return;
+  shots.forEach(img => img.classList.remove('was'));
+  shots[shown].classList.replace('on', 'was');
+  shots[n].classList.add('on');
+  shown = n;
+}, 4000);
+
+$('again').addEventListener('click', e => { e.preventDefault(); $('thanks').hidden = true; form.hidden = false; });
+</script>
+</body>
+</html>
