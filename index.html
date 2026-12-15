@@ -53,6 +53,7 @@ button.btn{width:100%}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 #rooms{background:var(--pale);margin-top:24px;padding-top:40px}
 #rooms+section{padding-top:40px}
+.signoff{font-size:27px}
 .hp{position:absolute;left:-9999px}
 #error{color:#7c1730;font-weight:600;margin:12px auto 0;text-align:center}
 #thanks{text-align:center;margin-top:22px}
@@ -114,7 +115,7 @@ a.btn:not([href]){cursor:default}
         <label class="choice"><input type="radio" name="response" value="unsure"> Not sure yet</label>
         <label class="choice"><input type="radio" name="response" value="no"> I don't think I can make it</label>
       </fieldset>
-      <label class="field"><span>Your name, plus any other adults you're replying for</span><input type="text" name="name" autocomplete="name" maxlength="200" required></label>
+      <label class="field"><span>Your name, plus any other adults you're replying for:</span><input type="text" name="name" autocomplete="name" maxlength="200" required></label>
       <label class="field"><span>Anything we should know? (optional)</span><textarea name="note" maxlength="1000"></textarea></label>
       <label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
       <button class="btn" type="submit">Send Reply</button>
@@ -133,7 +134,7 @@ a.btn:not([href]){cursor:default}
     <p><a class="btn" id="book" target="_blank" rel="noopener">Book a Room</a></p>
   </section>
 
-  <section>
+  <section class="signoff">
     <p>Can't wait to see you!<br>Love,<br>Grete &amp; Blake</p>
   </section>
 </main>
